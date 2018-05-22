@@ -1,3 +1,5 @@
+![](https://github.com/bikewindsoressex/bikekitchen/blob/master/bikekitchen.png)
+
 ### Shop Rules
 
 1. Don’t be a jerk. Treat all members with dignity and respect.
